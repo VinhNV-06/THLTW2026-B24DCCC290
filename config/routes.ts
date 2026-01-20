@@ -1,4 +1,7 @@
-﻿export default [
+﻿import component from "@/locales/en-US/component";
+import route from "mock/route";
+
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -42,21 +45,11 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
-
-	// DANH MUC HE THONG
-	// {
-	// 	name: 'DanhMuc',
-	// 	path: '/danh-muc',
-	// 	icon: 'copy',
-	// 	routes: [
-	// 		{
-	// 			name: 'ChucVu',
-	// 			path: 'chuc-vu',
-	// 			component: './DanhMuc/ChucVu',
-	// 		},
-	// 	],
-	// },
-
+	{
+		path: '/LapTrinhWeb2',
+		name: 'Thực hành 1',
+		component: './LapTrinhWeb2/table',
+	},
 	{
 		path: '/notification',
 		routes: [
