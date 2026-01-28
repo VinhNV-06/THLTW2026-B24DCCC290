@@ -1,7 +1,8 @@
 import React, { useState } from 'react'; 
 import { Table, Popconfirm, message, Button, Space, Input } from 'antd'; 
 import { DeleteOutlined, SearchOutlined } from '@ant-design/icons';
-import ProductFormManager from '../Bai2';
+import ProductFormManager from '../Bai1';
+import { render } from 'react-dom';
 
 const { Search } = Input;
 const initialData = [
@@ -30,7 +31,7 @@ const MyTable = () => {
 
     const columns = [
         { title: 'STT', dataIndex: 'stt', key: 'stt' },
-        { title: 'Tên sản phẩm', dataIndex: 'tenSP', key: 'tenSP' },
+        { title: 'Tên sản phẩm', dataIndex: 'tenSP', key: 'tenSP'},
         {
             title: 'Giá',
             dataIndex: 'gia',

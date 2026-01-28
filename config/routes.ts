@@ -51,6 +51,11 @@ export default [
 		component: './LapTrinhWeb2/table',
 	},
 	{
+		path: '/baitap2',
+		name: 'Bài tập 2',
+		component: './Bai2/index',
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
