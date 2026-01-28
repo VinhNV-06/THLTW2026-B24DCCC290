@@ -2,7 +2,7 @@ import React, { useMemo } from 'react';
 import { Card, Statistic, Row, Col, Progress, Badge } from 'antd';
 
 const Dashboard = ({ products = [], orders = [] }) => {
-	// ===== TÍNH TOÁN =====
+
 	const totalProducts = products.length;
 
 	const totalInventoryValue = useMemo(() => {
