@@ -56,6 +56,16 @@ export default [
 		component: './Bai2/index',
 	},
 	{
+		path: '/ThucHanhBai1',
+		name: 'Thực hành Bài 1',
+		component: './Thuc_Hanh_Bai_1/index',
+	},
+	{
+		path: '/ThucHanhBai2',
+		name: 'Thực hành Bài 2',
+		component: './Thuc_Hanh_Bai_2/StudyManager',
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
