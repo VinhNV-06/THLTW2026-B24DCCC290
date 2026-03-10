@@ -15,6 +15,7 @@ import { Question } from './typings';
 
 const QuestionManager: React.FC = () => {
 	const [questions, setQuestions] = useState<Question[]>(MOCK_QUESTIONS);
+	const [editingQuestion, setEditingQuestion] = useState<Question | null>(null);
 
 	const columns: ProColumns<Question>[] = [
 		{
@@ -46,7 +47,11 @@ const QuestionManager: React.FC = () => {
 		{
 			title: 'Thao tác',
 			valueType: 'option',
-			render: () => [<a key='edit'>Sửa</a>],
+			render: (_, record) => [
+				<a key='edit' onClick={() => setEditingQuestion(record)}>
+					Sửa
+				</a>,
+			],
 		},
 	];
 
@@ -61,6 +66,19 @@ const QuestionManager: React.FC = () => {
 				<ModalForm<Question>
 					key='add_question'
 					title='Thêm câu hỏi mới'
+					open={!!editingQuestion}
+					initialValues={editingQuestion || {}}
+					onOpenChange={(open) => {
+						if (!open) setEditingQuestion(null);
+					}}
+					onFinish={async (values) => {
+						const updated = questions.map((q) => (q.id === editingQuestion?.id ? { ...q, ...values } : q));
+
+						setQuestions(updated);
+						message.success('Đã cập nhật câu hỏi');
+						setEditingQuestion(null);
+						return true;
+					}}
 					trigger={
 						<Button type='primary' icon={<PlusOutlined />}>
 							Thêm câu hỏi
