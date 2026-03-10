@@ -66,6 +66,17 @@ export default [
 		component: './Thuc_Hanh_Bai_2/StudyManager',
 	},
 	{
+		path: '/TH02_B1',
+		name: 'Thực hành buổi 2 bài 1 ',
+		component: './TH02_B1/index',
+	},
+	{
+		path: '/TH02_B2',
+		name: 'Danh mục Môn học ',
+		component: './TH02_B2/QuestionManager',
+	},
+	
+	{
 		path: '/notification',
 		routes: [
 			{
