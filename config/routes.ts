@@ -75,7 +75,48 @@ export default [
 		name: 'Danh mục Môn học ',
 		component: './TH02_B2/QuestionManager',
 	},
-	
+	{
+		path: '/th03',
+		name: 'TH03 - Quản lý Đặt lịch', 
+		
+		routes: [
+			{
+				path: '/th03',
+				redirect: '/th03/dashboard', 
+			},
+			{
+				path: '/th03/dashboard',
+				name: 'Báo cáo Thống kê',
+				
+				component: './TH03/Dashboard',
+			},
+			{
+				path: '/th03/staff',
+				name: 'Quản lý Nhân viên',
+				
+				component: './TH03/Staff',
+			},
+			{
+				path: '/th03/services',
+				name: 'Danh mục Dịch vụ',
+				
+				component: './TH03/Services',
+			},
+			{
+				path: '/th03/appointments',
+				name: 'Lịch hẹn Khách hàng',
+				
+				component: './TH03/Appointments',
+			},
+			{
+				path: '/th03/reviews',
+				name: 'Đánh giá & Phản hồi',
+			
+				component: './TH03/Reviews',
+			},
+		],
+	},
+
 	{
 		path: '/notification',
 		routes: [
