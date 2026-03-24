@@ -1,5 +1,5 @@
-﻿import component from "@/locales/en-US/component";
-import route from "mock/route";
+﻿import component from '@/locales/en-US/component';
+import route from 'mock/route';
 
 export default [
 	{
@@ -77,46 +77,80 @@ export default [
 	},
 	{
 		path: '/th03',
-		name: 'TH03 - Quản lý Đặt lịch', 
-		
+		name: 'TH03 - Quản lý Đặt lịch',
+
 		routes: [
 			{
 				path: '/th03',
-				redirect: '/th03/dashboard', 
+				redirect: '/th03/dashboard',
 			},
 			{
 				path: '/th03/dashboard',
 				name: 'Báo cáo Thống kê',
-				
+
 				component: './TH03/Dashboard',
 			},
 			{
 				path: '/th03/staff',
 				name: 'Quản lý Nhân viên',
-				
+
 				component: './TH03/Staff',
 			},
 			{
 				path: '/th03/services',
 				name: 'Danh mục Dịch vụ',
-				
+
 				component: './TH03/Services',
 			},
 			{
 				path: '/th03/appointments',
 				name: 'Lịch hẹn Khách hàng',
-				
+
 				component: './TH03/Appointments',
 			},
 			{
 				path: '/th03/reviews',
 				name: 'Đánh giá & Phản hồi',
-			
+
 				component: './TH03/Reviews',
 			},
 		],
 	},
-
+	{
+		path: '/th04',
+		name: 'TH04 - Quản lý Văn bằng',
+		routes: [
+			{
+				path: '/th04',
+				redirect: '/th04/books',
+			},
+			{
+				path: '/th04/books',
+				name: 'Quản lý Sổ văn bằng',
+				component: './TH04/GraduationBooks',
+			},
+			{
+				path: '/th04/decisions',
+				name: 'Quyết định tốt nghiệp',
+				component: './TH04/Decisions',
+			},
+			{
+				path: '/th04/config',
+				name: 'Cấu hình biểu mẫu',
+				component: './TH04/FormConfig',
+			},
+			{
+				path: '/th04/diplomas',
+				name: 'Thông tin văn bằng',
+				component: './TH04/Diplomas',
+			},
+			{
+				path: '/th04/search',
+				name: 'Tra cứu văn bằng',
+				component: './TH04/Search',
+			},
+		],
+	},
 	{
 		path: '/notification',
 		routes: [
