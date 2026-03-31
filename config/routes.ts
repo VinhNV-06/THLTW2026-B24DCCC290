@@ -152,6 +152,36 @@ export default [
 		],
 	},
 	{
+		path: '/th05',
+		name: 'TH05 - Quản lý Câu lạc bộ',
+		routes: [
+			{
+				path: '/th05',
+				redirect: '/th05/clubs',
+			},
+			{
+				path: '/th05/clubs',
+				name: 'Danh sách Câu lạc bộ',
+				component: './TH05/clubs',
+			},
+			{
+				path: '/th05/applications',
+				name: 'Quản lý Đơn đăng ký',
+				component: './TH05/applications',
+			},
+			{
+				path: '/th05/members',
+				name: 'Quản lý Thành viên',
+				component: './TH05/members',
+			},
+			{
+				path: '/th05/statistics',
+				name: 'Báo cáo & Thống kê',
+				component: './TH05/index',
+			},
+		],
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
