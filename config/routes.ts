@@ -182,6 +182,41 @@ export default [
 		],
 	},
 	{
+		path: '/th06',
+		name: 'Quản lý Du lịch',
+		routes: [
+			{
+				path: '/th06',
+				redirect: '/th06/home',
+			},
+			{
+				path: '/th06/home',
+				name: 'Trang chủ',
+				component: './TH06/index',
+			},
+			{
+				path: '/th06/destinations',
+				name: 'Khám phá điểm đến',
+				component: './TH06/destinations',
+			},
+			{
+				path: '/th06/itinerary',
+				name: 'Lịch trình cá nhân',
+				component: './TH06/itinerary',
+			},
+			{
+				path: '/th06/budget',
+				name: 'Quản lý ngân sách',
+				component: './TH06/budget',
+			},
+			{
+				path: '/th06/admin',
+				name: 'Quản trị hệ thống',
+				component: './TH06/admin',
+			},
+		],
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
