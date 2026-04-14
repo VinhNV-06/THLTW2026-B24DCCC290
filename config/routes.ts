@@ -217,6 +217,32 @@ export default [
 		],
 	},
 	{
+		path: '/ktgk',
+		name: 'Quản lý Khóa học',
+		icon: 'book', 
+		routes: [
+			{
+				path: '/ktgk',
+				redirect: '/ktgk/list',
+			},
+			{
+				path: '/ktgk/list',
+				name: 'Danh sách khóa học',
+				component: './KTGK/app', 
+			},
+			{
+				path: '/ktgk/lecturers',
+				name: 'Danh sách giảng viên',
+				component: './KTGK/app', 
+			},
+			{
+				path: '/ktgk/statistics',
+				name: 'Thống kê đào tạo',
+				component: './KTGK/app',
+			},
+		],
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
