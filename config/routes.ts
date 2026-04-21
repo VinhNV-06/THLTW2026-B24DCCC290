@@ -219,7 +219,7 @@ export default [
 	{
 		path: '/ktgk',
 		name: 'Quản lý Khóa học',
-		icon: 'book', 
+		icon: 'book',
 		routes: [
 			{
 				path: '/ktgk',
@@ -228,17 +228,53 @@ export default [
 			{
 				path: '/ktgk/list',
 				name: 'Danh sách khóa học',
-				component: './KTGK/app', 
+				component: './KTGK/app',
 			},
 			{
 				path: '/ktgk/lecturers',
 				name: 'Danh sách giảng viên',
-				component: './KTGK/app', 
+				component: './KTGK/app',
 			},
 			{
 				path: '/ktgk/statistics',
 				name: 'Thống kê đào tạo',
 				component: './KTGK/app',
+			},
+		],
+	},
+	{
+		path: '/th07',
+		name: 'TH07 - Blog Cá Nhân',
+		routes: [
+			{
+				path: '/th07',
+				redirect: '/th07/home',
+			},
+			{
+				path: '/th07/home',
+				name: 'Trang chủ Blog',
+				component: './TH07/Home',
+			},
+			{
+				path: '/th07/about',
+				name: 'Giới thiệu',
+				component: './TH07/About',
+			},
+			{
+				path: '/th07/admin-posts',
+				name: 'Quản lý bài viết',
+				component: './TH07/AdminPosts',
+			},
+			{
+				path: '/th07/admin-tags',
+				name: 'Quản lý thẻ',
+				component: './TH07/AdminTags',
+			},
+			{
+				path: '/th07/post/:slug',
+				name: 'Chi tiết bài viết',
+				hideInMenu: true,
+				component: './TH07/PostDetail',
 			},
 		],
 	},
