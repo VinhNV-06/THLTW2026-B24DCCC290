@@ -279,6 +279,31 @@ export default [
 		],
 	},
 	{
+		path: '/th09',
+		name: 'TH09 - Kanban Board',
+		routes: [
+			{
+				path: '/th09',
+				redirect: '/th09/dashboard',
+			},
+			{
+				path: '/th09/dashboard',
+				name: 'Dashboard Thống Kê',
+				component: './TH09/dashboard',
+			},
+			{
+				path: '/th09/kanban',
+				name: 'Bảng Kanban',
+				component: './TH09/kanban',
+			},
+			{
+				path: '/th09/tasks',
+				name: 'Quản lý Công việc',
+				component: './TH09/tasks',
+			},
+		],
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
